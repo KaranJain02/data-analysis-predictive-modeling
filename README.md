@@ -45,8 +45,8 @@ also highlights key factors influencing customer churn.
    python -m venv venv
    venv\Scripts\activate
 3. Install dependencies
-   '''bash
+   ```bash
    pip install -r requirements.txt
 4. Open and run the notebook
-   '''bash
+   ```bash
    notebooks/customer_churn_analysis.ipynb
